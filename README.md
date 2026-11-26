@@ -9,8 +9,9 @@ willst, an deinen **KI-Assistenten** (zum Beispiel Claude), der dich abfragt und
 was sich geklärt hat. Nichts verlässt den Rechner, ausser was du dem Assistenten im
 Gespräch selbst zeigst.
 
-Website: **[morpha.ch](https://morpha.ch)**. Hier liegen die fertigen Versionen für Mac
-und Windows; die App aktualisiert sich von hier.
+Website: **[morpha.ch](https://morpha.ch)** · Neu in jeder Version: [morpha.ch/neu](https://morpha.ch/neu).
+Hier liegen die fertigen Versionen für den Mac; die App aktualisiert sich von hier. Eine neue
+Windows-Fassung folgt, die letzte ist [0.20.0](https://github.com/timix0513/morpha-releases/releases/tag/v0.20.0).
 Bis 0.9 hiess sie **Vorlesung-Sync** – siehe [Von Vorlesung-Sync zu Morpha](#von-vorlesung-sync-zu-morpha).
 
 ![Heute: oben „Jetzt“ mit dem nächsten Termin, wie viel offen ist und einem Vorschlag, darunter die Lektüre bis zur nächsten Sitzung](bilder/heute.png)
@@ -33,8 +34,9 @@ Unter [Releases → neueste Version](https://github.com/timix0513/morpha-release
 | Datei | wofür |
 |---|---|
 | `Morpha-<v>-mac.dmg` | Mac (Apple Silicon), zum Installieren |
-| `Morpha-<v>-windows-setup.exe` | Windows, zum Installieren |
 | `Morpha-<v>-mac.zip` | nur für die Updates der App, nicht von Hand nötig |
+| `Morpha-<v>.mcpb` | Erweiterung für Claude Desktop, für die MCP-Registry. Nicht nötig: Die App richtet Claude selbst ein ([Mit KI und Anki lernen](#mit-ki-und-anki-lernen)) |
+| `Morpha-<v>-windows-setup.exe` | Windows, zum Installieren – zurzeit nur bis 0.20.0 |
 
 Der Eintrag „Modelle für Morpha“ in der Liste ist keine App-Version: Dort liegen die
 Sprachmodelle fürs Übersetzen, die Morpha bei Bedarf selbst lädt.
@@ -46,7 +48,7 @@ Sprachmodelle fürs Übersetzen, die Morpha bei Bedarf selbst lädt.
 notarisiert, deshalb meldet macOS beim ersten Öffnen, sie sei nicht überprüft:
 Systemeinstellungen → Datenschutz & Sicherheit → ganz unten „Dennoch öffnen“.
 
-**Windows:** Den Installer ausführen, Adminrechte braucht er nicht. Windows SmartScreen
+**Windows** (bis 0.20.0): Den Installer ausführen, Adminrechte braucht er nicht. Windows SmartScreen
 zeigt einmal eine Warnung: „Weitere Informationen“ → „Trotzdem ausführen“. Die
 Transkription läuft unter Windows auf der CPU und ist deutlich langsamer als auf dem Mac.
 
