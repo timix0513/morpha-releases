@@ -148,7 +148,8 @@ Sitzung ein.
 
 **Das Fenster.** Links die Seitenleiste: *Heute*, *Woche*, *Karten* (siehe
 [Karten und Lernfortschritt](#karten-und-lernfortschritt)), darunter deine Kurse, jeder mit
-eigener Farbe, und eingeklappt das Archiv. Unten das Zahnrad für die Einstellungen – ein
+eigener Farbe, unter einem Kurs eingerückt seine *Lernfassung* (siehe [Kurse](#heute-woche-und-kurse)),
+und eingeklappt das Archiv. Unten das Zahnrad für die Einstellungen – ein
 Punkt daran heisst, ein Update ist da. Aufnahme, Auswertung und Reader nehmen das ganze
 Fenster; „Zurück“ oder `Esc` führt zurück. **Neu** (oben rechts oder `⌘N`, Windows
 `Strg+N`) legt eine Vorlesung, einen Text oder einen Kurs an.
@@ -321,6 +322,13 @@ eingeklappt die **Texte** des Kurses und **Älteres** (gelesene Aufgaben). Eine 
 markierst du bei den Texten mit ⋯ › *Altklausur*: Sie steht dann unter Prüfungsfest, Claude
 stellt Fragen und Probeklausuren in ihrem Stil, und ⋯ › *Mit Claude als Probeklausur*
 kopiert den Ablauf, um sie selbst zu schreiben und korrigieren zu lassen.
+
+**Lernfassung.** Deine eigene Zusammenfassung eines Kurses, als PDF, liest du in Morpha wie
+jeden Text: aufnehmen (in den Kurs ziehen oder *Neu* › *Text*), dann bei den Texten ⋯ ›
+*Lernfassung*. Sie steht dann in der Seitenleiste eingerückt unter dem Kurs, ein Klick öffnet
+sie dort, wo du aufgehört hast. Markieren, Notizen und Stift gehen wie im Reader überall, auch
+in Tabellen: Die Auswahl bleibt in der Zelle. Claude sieht deine Markierungen. Eine neue
+Fassung der PDF nimmst du als neuen Text auf; die Markierungen bleiben in der alten.
 
 ![Kursseite: links „Als Nächstes“ und die Sitzungen mit ihrem Stand, rechts Prüfung, prüfungsfest, Lernzeit und neue Karten](bilder/kurs.png)
 
