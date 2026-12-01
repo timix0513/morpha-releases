@@ -21,7 +21,7 @@ Versionen hatten eine Startseite mit Kacheln.*
 **Inhalt:** [Herunterladen](#herunterladen) · [Installieren](#installieren) ·
 [Einrichtung, Einstellungen und Hilfe](#einrichtung-einstellungen-und-hilfe) ·
 [So geht’s](#so-gehts) · [Heute, Woche und Kurse](#heute-woche-und-kurse) · [Lernsitzung](#lernsitzung) ·
-[Aufnehmen](#aufnehmen) · [Auswertung](#auswertung) · [Nachhören](#nachhören) · [Teilen](#teilen) ·
+[Abrufen](#abrufen-aus-der-lernfassung) · [Aufnehmen](#aufnehmen) · [Auswertung](#auswertung) · [Nachhören](#nachhören) · [Teilen](#teilen) ·
 [Lektüre und Reader](#lektüre-und-reader) · [Karten und Lernfortschritt](#karten-und-lernfortschritt) ·
 [Updates und Daten](#updates-und-daten) · [Von Vorlesung-Sync zu Morpha](#von-vorlesung-sync-zu-morpha) ·
 [Mit KI und Anki lernen](#mit-ki-und-anki-lernen)
@@ -327,7 +327,9 @@ kopiert den Ablauf, um sie selbst zu schreiben und korrigieren zu lassen.
 jeden Text: aufnehmen (in den Kurs ziehen oder *Neu* › *Text*), dann bei den Texten ⋯ ›
 *Lernfassung*. Sie steht dann in der Seitenleiste eingerückt unter dem Kurs, ein Klick öffnet
 sie dort, wo du aufgehört hast. Markieren, Notizen und Stift gehen wie im Reader überall, auch
-in Tabellen: Die Auswahl bleibt in der Zelle. Claude sieht deine Markierungen. Eine neue
+in Tabellen: Die Auswahl bleibt in der Zelle. Hat die PDF keine Lesezeichen, liest Morpha
+die Kapitel aus den Überschriften – das Seitenleisten-Symbol links oben zeigt sie, ein Klick
+springt hin. Claude sieht deine Markierungen. Eine neue
 Fassung der PDF nimmst du als neuen Text auf; die Markierungen bleiben in der alten.
 
 ![Kursseite: links „Als Nächstes“ und die Sitzungen mit ihrem Stand, rechts Prüfung, prüfungsfest, Lernzeit und neue Karten](bilder/kurs.png)
@@ -424,6 +426,64 @@ Start einen Fokus ein und am Ende aus. macOS lässt das nur über Kurzbefehle zu
 *Kurzbefehle* zwei anlegen, „Morpha Fokus an“ (Aktion *Fokus festlegen* → z. B. *Nicht
 stören* ein) und „Morpha Fokus aus“ (dasselbe, aus). Andere Namen trägst du in der
 Einstellung ein; fehlt einer, ist das Feld rot, mit *Kurzbefehle öffnen*.
+
+## Abrufen aus der Lernfassung
+
+Wiederlesen fühlt sich nach Lernen an, Abrufen bringt es: Morpha fragt deine
+[Lernfassung](#heute-woche-und-kurse) Stück für Stück ab, du antwortest aus dem Kopf und
+hältst mit einer Taste fest, ob es sass. Danach weiss Morpha, was sitzt, und im zweiten
+Durchgang kommt nur noch der Rest.
+
+**Was abgefragt wird.** Morpha liest es selbst aus der PDF, ohne Einrichten: jede Zeile
+einer Tabelle (links die Frage, rechts die Antwort, etwa deine *Ketten*), jede *Abbildung*
+mit *Zu sehen / Bedeutet / Falle*, jedes Paper mit seinen Leitfragen Q1–Q5 und jede
+Prüfungsfrage *F 2.1 … (8 Points)* mit ihrem Antwortgerüst. Damit das klappt, braucht die
+Lernfassung diesen festen Aufbau: Kapitel als Überschriften (mit *(VL 2)* im Titel, dann
+weiss Morpha, zu welcher Sitzung sie gehören), Tabellen mit fetter Kopfzeile, Abbildungen
+mit der Unterschrift *Abbildung 2.1: …*, Prüfungsfragen mit Punkten und ein Teil
+*Antwortgerüste* mit denselben Nummern.
+
+**Wo es losgeht.**
+- In der Seitenleiste: mit der Maus über die *Lernfassung* fahren, rechts erscheint *Abrufen*.
+- Im Reader einer Lernfassung oben: *Abrufen*.
+- Im Wochenplan: Blöcke *Abfragen* und *Probeklausur* eines Kurses mit Lernfassung haben
+  *Abrufen* als Hauptknopf – mit dem Kapitel der Sitzung schon gewählt bzw. gleich als
+  Probeklausur. Über *Start* läuft dabei der Timer einer [Lernsitzung](#lernsitzung) mit.
+- Auf der Kursseite: in der aufgeklappten Sitzung *Abrufen* (das Kapitel dieser Sitzung);
+  rechts steht, sobald du abgerufen hast, wie viel aus der Lernfassung sitzt – ein Klick
+  öffnet das Abrufen.
+
+**So läuft es.** Im Startfenster wählst du das Kapitel und was dazugehört (Ketten,
+*Abbildungen erklären*, Paper, eine *Frage auf Zeit*); *Nur was nicht sass* lässt weg, was
+schon sitzt oder heute schon dran war. Dann kommt eine Frage nach der anderen, die Antwort
+ist verdeckt:
+1. Antworte aus dem Kopf – laut, auf Papier oder getippt.
+2. **Leertaste** zeigt die Antwort aus deiner Lernfassung.
+3. **1** Fehlt, **2** Wackelt, **3** Sitzt – „Sitzt“ heisst: die ganze Kette mit Mechanismus,
+   ohne Hilfe. Morpha speichert und zeigt die nächste Frage.
+
+Eine Abbildung, die du schon einmal hattest, kommt zuerst nur mit dem Titel: skizzier sie,
+bevor du sie siehst. Am Ende zeigt der Rückblick, was wieder dran ist; *Die fehlenden noch
+einmal* holt sie gleich zurück. **Esc** beendet jederzeit, Bewertetes bleibt gespeichert.
+
+**Frage auf Zeit.** Wie in der Prüfung: nur die Frage und eine Uhr, ein Punkt = eine Minute
+(*Kurzgerüst*: 3 Minuten, nur den Aufbau). Läuft die Zeit ab, wird die Uhr orange – du darfst
+weiterschreiben. Tippen oder *Ich schreibe auf Papier*, dann **⌘⏎**. Danach hakst du im
+Antwortgerüst ab, was in deiner Antwort steht (**1**–**9**, **⏎** weiter); was fehlt, bleibt
+farbig. **Probeklausur** (zweiter Reiter): Morpha zieht Fragen quer durch die Kapitel bis
+zur Punktzahl deiner Prüfung, zuerst solche, die du noch nie auf Zeit geschrieben hast –
+5 Minuten Lesezeit, eine Uhr für alles, dann das Gerüst Frage für Frage.
+
+**Antwort aufnehmen.** Statt laut für dich zu antworten, kannst du mit **R** ins Mikrofon
+sprechen (R oder Leertaste beendet, höchstens 5 Minuten). Morpha schreibt es auf deinem Mac
+um und löscht den Ton gleich danach; den Text kannst du vor dem Bewerten korrigieren.
+Während eine Vorlesung aufnimmt, geht das nicht – das Mikrofon gehört dann dem Hörsaal.
+
+**Was danach passiert.** Hast du ein ganzes Kapitel abgerufen, steht bei der Sitzung im
+Kurs, wie es sass (sicher, wackelig oder Lücke), und der Block *Abfragen* von heute hakt
+sich ab. Im Reader markiert ein Punkt am Rand, was fehlte, ein Ring, was wackelte. Die Zeit
+zählt als Lernzeit des Kurses in der Woche – auch ohne Timer. Wann du wiederholst, bestimmt
+dein Wochenplan, nicht Morpha.
 
 ## Aufnehmen
 
