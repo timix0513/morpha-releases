@@ -475,6 +475,12 @@ Eine Abbildung, die du schon einmal hattest, kommt zuerst nur mit dem Titel: ski
 bevor du sie siehst. Am Ende zeigt der Rückblick, was wieder dran ist; *Die fehlenden noch
 einmal* holt sie gleich zurück. **Esc** beendet jederzeit, Bewertetes bleibt gespeichert.
 
+**Verdrückt?** **←** (oder der Pfeil oben links) geht einen Schritt zurück: Die Antwort wird
+wieder verdeckt, und am Anfang einer Frage nimmt es deine letzte Bewertung zurück und zeigt
+die Frage davor noch einmal – so, wie du sie bewertet hast. Das geht auch aus dem Rückblick
+(*Zurück zur letzten Einheit*; nach einem Esc aus Versehen: *Weiter abrufen*). Nur während
+eine Probeklausur läuft, geht es nicht.
+
 **Frage auf Zeit.** Wie in der Prüfung: nur die Frage und eine Uhr, ein Punkt = eine Minute
 (*Kurzgerüst*: 3 Minuten, nur den Aufbau). Läuft die Zeit ab, wird die Uhr orange – du darfst
 weiterschreiben. Tippen oder *Ich schreibe auf Papier*, dann **⌘⏎**. Danach hakst du im
@@ -482,6 +488,11 @@ Antwortgerüst ab, was in deiner Antwort steht (**1**–**9**, **⏎** weiter); 
 farbig. **Probeklausur** (zweiter Reiter): Morpha zieht Fragen quer durch die Kapitel bis
 zur Punktzahl deiner Prüfung, zuerst solche, die du noch nie auf Zeit geschrieben hast –
 5 Minuten Lesezeit, eine Uhr für alles, dann das Gerüst Frage für Frage.
+
+**Antwort schreiben.** Magst du nicht sprechen, tippst du die Antwort: **T** öffnet ein
+Textfeld, **⌘⏎** (oder Esc) ist fertig. Der Text steht dann über der Lösung, du kannst ihn
+noch korrigieren, und er wird mit deiner Bewertung gespeichert. Mit „Claude in Morpha“
+vergleicht Claude ihn mit der Lernfassung und schlägt eine Bewertung vor.
 
 **Antwort aufnehmen.** Statt laut für dich zu antworten, kannst du mit **R** ins Mikrofon
 sprechen (R oder Leertaste beendet, höchstens 5 Minuten). Morpha schreibt es auf deinem Mac
