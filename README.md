@@ -527,6 +527,83 @@ sich ab. Im Reader markiert ein Punkt am Rand, was fehlte, ein Ring, was wackelt
 zählt als Lernzeit des Kurses in der Woche – auch ohne Timer. Wann du wiederholst, bestimmt
 dein Wochenplan, nicht Morpha.
 
+### Mündlich üben
+
+Für eine mündliche Prüfung hilft Ablesen wenig: Du musst frei sprechen, in einer Ordnung, und
+Nachfragen standhalten. Hat deine Lernfassung *Gruppenfragen*, gibt es im Startfenster von
+Abrufen neben *Kapitel* den Reiter **Mündlich**. Kurse ohne Gruppenfragen sehen davon nichts.
+
+**Was die Lernfassung dafür braucht.** Pro Gruppenfrage drei Teile, untereinander:
+- eine Überschrift *G 3.1 · Titel* in fetter Schrift am Rand (*G*, Kapitelnummer, Punkt,
+  laufende Nummer, Mittelpunkt, ein kurzer Titel),
+- darunter die Frage als Zitat,
+- dann eine Tabelle mit der Kopfzeile *Baustein | Inhalt* – das ist die Lösung, die Morpha
+  verdeckt hält.
+
+Dazu einmal im Dokument eine Liste *So antwortest du*: nummeriert, pro Schritt ein fetter
+Name und eine Erklärung (*1. **Antwort** in einem Satz …*). Das ist dein Antwortschema für
+alle Gruppenfragen; fehlt es, nimmt Morpha Antwort, Argument, Stärkster Einwand, Erwiderung,
+Verbindung. Das Datum der Sitzung darf im Kapiteltitel vorn oder hinten stehen –
+*(23.09., Online-Lecture I)* genauso wie *(23.09.)* –, dann weiss Morpha, zu welcher Sitzung
+ein Kapitel gehört.
+
+**Wo es losgeht.** Wie sonst beim Abrufen, dazu:
+- Im Wochenplan an Blöcken *Sprechen*: *Abrufen* öffnet gleich *Mündlich*, beim Kapitel der
+  Sitzung des Blocks. *Mit Claude* bleibt daneben, wenn du lieber mit Claude sprichst.
+- Auf der Kursseite rechts die Zeile *Gruppenfragen*: wie viele sitzen, wackeln, fehlen und
+  nie dran waren – ein Klick öffnet *Mündlich*.
+
+**Eine Frage durchgehen.** Wähl ein Kapitel und eine Gruppenfrage (daneben steht, wie sie
+zuletzt sass) und *Anfangen*. Du siehst nur die Frage und eine Uhr bis 3:00; danach wechselt
+sie die Farbe und läuft weiter. Sprich deine Antwort nach dem Schema:
+- laut für dich, dann **Leertaste**,
+- ins Mikrofon (**R**, noch einmal R zum Beenden) – Morpha schreibt es auf deinem Mac um,
+- oder Stichworte tippen (**T**, fertig mit **⌘⏎**).
+
+Dann hakst du die fünf Schritte ab, die in deiner Antwort waren (**↑ ↓** wählen,
+**Leertaste** hakt ab); rechts stehen die Bausteine aus deiner Lernfassung zum Vergleich.
+Alle fünf heisst *Sitzt*, drei oder vier *Wackelt*, weniger *Fehlt* – **⏎** übernimmt das,
+**1**/**2**/**3** entscheidest du selbst. Nur Positionen aufzählen heisst übrigens: Schritt 1
+fehlt.
+
+**Ziehen.** In der Prüfung wählst du nicht, du wirst gefragt. *Eine Frage ziehen* nimmt
+zufällig eine, zuerst aus denen, die nie dran waren oder nicht sitzen und heute noch nicht
+dran waren, und fängt gleich an. Im Rückblick zieht *Noch eine Frage ziehen* die nächste –
+gut für zehn, fünfzehn Minuten am Tag.
+
+**Nachfragen.** Mit *Claude in Morpha* (Einstellungen › Claude) und einer Antwort als Text
+(aufgenommen oder getippt) steht beim Abhaken **Nachfragen** (**N**). Claude fragt dann wie
+der Prüfer nach – eine Frage pro Runde, aus dem Stoff des Kapitels: Was würde jemand
+einwenden, überzeugt Sie das, wie passt das zu einer anderen Sitzung. Die Lösung verrät
+Claude nicht, und gelobt wird nicht. Du antwortest mit **R** oder **T**, höchstens drei
+Runden; **U** geht früher zum Urteil. Das Urteil zeigt, was du genannt hast, was fehlt und
+was ungenau war, dazu Claudes Vorschlag – **⏎** übernimmt ihn, **1**/**2**/**3** entscheidest
+du; **Leertaste** zeigt die Bausteine.
+
+**Probeprüfung.** Die Zeile unter den Gruppenfragen spielt die Prüfung durch: Morpha zieht
+eine Frage aus allen, du sprichst bis zu 5 Minuten am Stück (die Aufnahme läuft von Beginn
+an; **R** beendet früher), ohne Schema und ohne Bausteine. Dann fragt Claude nach, bis die Uhr
+10:00 zeigt. Am Ende steht eine Einschätzung mit Note (1–6, in halben Noten), Begründung und
+zwei Verbesserungen. Gespeichert wird erst, wenn du die Frage mit **1**/**2**/**3** bewertest
+oder Claudes Vorschlag mit **⏎** übernimmst – bis dahin ist *Fertig* aus, und Schliessen fragt
+nach. Danach siehst du Claudes Urteil und die Bausteine zum Nachlesen. Die Probeprüfung
+braucht *Claude in Morpha* und das Mikrofon; ohne Claude steht dort ein Hinweis.
+
+**Tasten.** **Leertaste** fertig gesprochen bzw. Schritt abhaken, **R** aufnehmen, **T**
+tippen, **↑ ↓** Schritt wählen, **1**/**2**/**3** bewerten, **⏎** Vorschlag übernehmen,
+**N** Nachfragen, **U** zum Urteil bzw. zur Einschätzung, **←** zurück, **Esc** beenden.
+
+**Ohne Claude, ohne Mikrofon.** Durchgehen und Ziehen gehen immer: ohne Mikrofon laut für
+dich oder getippt, ohne Claude mit Abhaken und den Bausteinen. Nachfragen brauchen Claude und
+eine Antwort als Text (getippte Stichworte reichen), die Probeprüfung Claude und das
+Mikrofon. Während eine Vorlesung aufnimmt, gehört das Mikrofon dem Hörsaal – dann bleiben
+laut und getippt.
+
+**Was danach passiert.** Jede Gruppenfrage weiss, wie sie zuletzt sass. Hat jede Gruppenfrage
+eines Kapitels ein Ergebnis – über mehrere Tage verteilt genügt –, steht bei der Sitzung im
+Kurs, wie es fürs Sprechen sitzt, und der Block *Sprechen* von heute hakt sich ab. Im Reader
+markiert ein Punkt am Rand, welche Gruppenfrage fehlte, ein Ring, welche wackelte.
+
 ## Aufnehmen
 
 Der Prof klickt, du folgst – deshalb ist der Sprung zu einer Foliennummer wichtiger als
