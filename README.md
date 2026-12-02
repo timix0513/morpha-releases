@@ -267,6 +267,15 @@ schmal, steht die Spalte oben.
   auswählen**. Darunter „In Anki lernen“, „Alle Karten“ und wie alt der Anki-Stand ist.
 - **Mit Claude:** kopiert einen Ablauf für den ganzen Kurs – Vertiefen, Abfragen,
   Probeklausur oder Sprechen, dazu die Blöcke aus deinem Profil –, du fügst ihn in Claude ein.
+  Neu dabei: **Standort** (etwa 5 Minuten) – „Sind wir auf dem richtigen Weg?“ Claude fragt
+  zuerst, wie es aus deiner Sicht läuft, und antwortet dann in höchstens zehn Zeilen mit
+  Zahlen: reicht die Zeit bis zur Prüfung, bleibt es hängen, lernst du, was geprüft wird.
+  Grundlage ist, wie viel pro Thema sitzt – Karten in Anki, die gelernt und nicht fällig
+  sind, und was beim [Abrufen](#abrufen-aus-der-lernfassung) zuletzt sass; Lektüre steht als
+  „gelesen“ daneben. Auf Wunsch fragt Claude drei Dinge ab, die als sicher gelten, und
+  macht am Ende höchstens einen Vorschlag; geändert wird nur mit deinem Okay. Ohne Kurs
+  (in Claude über „+“) geht der Standort über alle Kurse mit Prüfung, und *Woche planen*
+  beginnt damit.
 
 **Landkarte und Lernablauf.** Damit die Karten nicht dein erster Kontakt mit dem Stoff sind,
 gibt es pro Sitzung einen festen Ablauf: **1** die Landkarte des Kurses anschauen (eine
