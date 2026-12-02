@@ -499,6 +499,19 @@ sprechen (R oder Leertaste beendet, höchstens 5 Minuten). Morpha schreibt es au
 um und löscht den Ton gleich danach; den Text kannst du vor dem Bewerten korrigieren.
 Während eine Vorlesung aufnimmt, geht das nicht – das Mikrofon gehört dann dem Hörsaal.
 
+**Claudes Vergleich.** Mit „Claude in Morpha“ legt Claude deine geschriebene oder
+gesprochene Antwort neben die Lernfassung: *Genannt*, *Fehlt* (nur als Frage – die Lösung
+zeigt die Lernfassung) und *Ungenau*, dazu eine Bewertung als Vorschlag. Was du sagst, das
+in der Lernfassung gar nicht steht, kommt unter *Nicht in der Lernfassung – selbst prüfen*:
+Claude beurteilt es nicht, und an der Bewertung ändert es nichts. Besserst du die Antwort
+nach, als die Lösung schon offen war, steht beim Ergebnis *Nach der Lösung geändert*.
+
+**Auf Englisch antworten.** Ist deine Prüfung englisch, übst du am besten auch so: Stell
+im Start *Antworten auf* auf *Englisch* oder drück **S** (während des Abrufens oben rechts
+*DE | EN*). Morpha schreibt deine gesprochene Antwort dann englisch um, und mit *Claude in
+Morpha* kommt auch Claudes Rückmeldung auf Englisch. Die Fragen und Lösungen aus deiner
+Lernfassung bleiben, wie sie sind. Morpha merkt sich die Sprache pro Kurs.
+
 **Was danach passiert.** Hast du ein ganzes Kapitel abgerufen, steht bei der Sitzung im
 Kurs, wie es sass (sicher, wackelig oder Lücke), und der Block *Abfragen* von heute hakt
 sich ab. Im Reader markiert ein Punkt am Rand, was fehlte, ein Ring, was wackelte. Die Zeit
