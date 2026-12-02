@@ -512,6 +512,15 @@ im Start *Antworten auf* auf *Englisch* oder drück **S** (während des Abrufens
 Morpha* kommt auch Claudes Rückmeldung auf Englisch. Die Fragen und Lösungen aus deiner
 Lernfassung bleiben, wie sie sind. Morpha merkt sich die Sprache pro Kurs.
 
+**Nicht verstanden? Claude fragen.** Sobald die Lösung zu sehen ist (bei einer Frage auf Zeit
+das Antwortgerüst), drück **F** oder *Claude fragen*: Rechts geht ein Gespräch auf, die Lösung
+bleibt links stehen. Schreib, was dir unklar ist – Claude kennt die Frage, die Lösung, deine
+Antwort und seinen Vergleich, schaut bei Bedarf in deiner Lernfassung, den Folien und dem
+Transkript nach und nennt die Stelle, auf die sich die Antwort stützt. **⏎** schickt, **Esc**
+schliesst; das Gespräch bleibt bei der Frage, **F** holt es zurück. Bewerten geht wie immer,
+und an deinem Stand ändert das Gespräch nichts. Danach findest du es unter *Claude* ›
+*Letzte Gespräche*. Dafür muss *Claude in Morpha* in den Einstellungen an sein.
+
 **Was danach passiert.** Hast du ein ganzes Kapitel abgerufen, steht bei der Sitzung im
 Kurs, wie es sass (sicher, wackelig oder Lücke), und der Block *Abfragen* von heute hakt
 sich ab. Im Reader markiert ein Punkt am Rand, was fehlte, ein Ring, was wackelte. Die Zeit
