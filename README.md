@@ -338,8 +338,9 @@ jeden Text: aufnehmen (in den Kurs ziehen oder *Neu* › *Text*), dann bei den T
 sie dort, wo du aufgehört hast. Markieren, Notizen und Stift gehen wie im Reader überall, auch
 in Tabellen: Die Auswahl bleibt in der Zelle. Hat die PDF keine Lesezeichen, liest Morpha
 die Kapitel aus den Überschriften – das Seitenleisten-Symbol links oben zeigt sie, ein Klick
-springt hin. Claude sieht deine Markierungen. Eine neue
-Fassung der PDF nimmst du als neuen Text auf; die Markierungen bleiben in der alten.
+springt hin. Claude sieht deine Markierungen. Hast du sie überarbeitet, liest du die neue
+Fassung in denselben Text ein – Markierungen und dein Stand ziehen mit (siehe
+[Neue Fassung einlesen](#neue-fassung-einlesen)).
 
 ![Kursseite: links „Als Nächstes“ und die Sitzungen mit ihrem Stand, rechts Prüfung, prüfungsfest, Lernzeit und neue Karten](bilder/kurs.png)
 
@@ -526,6 +527,43 @@ Kurs, wie es sass (sicher, wackelig oder Lücke), und der Block *Abfragen* von h
 sich ab. Im Reader markiert ein Punkt am Rand, was fehlte, ein Ring, was wackelte. Die Zeit
 zählt als Lernzeit des Kurses in der Woche – auch ohne Timer. Wann du wiederholst, bestimmt
 dein Wochenplan, nicht Morpha.
+
+### Neue Fassung einlesen
+
+Deine Lernfassung wächst mit dem Semester, meist um neue Kapitel. Die neue PDF nimmst du
+nicht als zweiten Text auf, sondern liest sie in denselben ein – dann bleibt alles, was du
+schon damit gemacht hast.
+
+**Übernehmen.** Hast du die PDF dort gespeichert, woher Morpha sie hat, merkt Morpha das von
+selbst: Unter der Lernfassung in der Seitenleiste und oben im Reader steht *Neue Fassung
+vom 2.12. · 92 S.* mit **Übernehmen**. Bist du gerade am Abrufen, wartet der Hinweis, bis du
+fertig bist. Liegt die neue Fassung woanders, nimm im Reader ⋯ › *Neue Fassung …* (oder
+dasselbe bei den Texten auf der Kursseite) und wähl die PDF aus. Von selbst ersetzt Morpha
+nie etwas; die alte PDF bleibt gesichert.
+
+**Was mitzieht.** Markierungen, Notizen, Striche, Kernaussagen, was du schon gelesen hast,
+und dein Stand beim Abrufen – auch wenn ein Kapitel ein paar Seiten nach hinten gerutscht
+ist. Danach steht oben eine Zeile, was sich geändert hat, etwa *92 S., 9 dazu · 46 neue
+Einheiten, 2 mit geänderter Antwort · 1 Markierung mitgezogen*.
+
+**Lage prüfen.** Hast du einen Satz umgeschrieben oder gestrichen, findet Morpha eine
+Markierung darin nicht sicher wieder. Sie bleibt dann an der wahrscheinlichsten Stelle und
+steht in den Anmerkungen mit *Lage prüfen*; angeklickt zeigt sie, wo sie in der alten
+Fassung lag. *Passt so* lässt sie, wo sie ist, *Verschieben* setzt sie neu, *Mit Claude*
+lässt Claude die Stelle im neuen Text suchen.
+
+**Neu in dieser Fassung.** *Neues abrufen* in der Zeile nach dem Übernehmen öffnet das
+Abrufen mit dem Schalter *Neu in dieser Fassung*: nur die Einheiten, die neu dazugekommen
+sind (er steht auch sonst im Startfenster, solange es Neues gibt). Was du schon abgerufen
+hast, behält seinen Stand. Hast du eine Antwort geändert, trägt die Einheit die Marke
+*geändert* und kommt bei *Nur was nicht sass* wieder – dein altes „Sitzt“ galt ja der alten
+Antwort. Auf der Kursseite steht bei der Sitzung, wie viel dort neu abzurufen ist.
+
+**Mit Claude.** Frag *„Haben wir die neuste Lernfassung?“* – Claude sieht, ob die Datei
+neuer ist, und liest sie nach deinem Okay ein. Hat sich eine Frage nur leicht verändert,
+legt Claude dir alte und neue nebeneinander vor und fragt, ob es dieselbe ist; dann zählt
+dein bisheriger Stand für die neue. Auch Markierungen mit *Lage prüfen* klärt Claude mit dir
+(*Aufräumen*).
 
 ### Mündlich üben
 
@@ -977,6 +1015,9 @@ mehr mit und rutscht danach im Kurs unter „Älteres“.
   erkennen …“, wenn in einem Scan Wörter fehlen oder falsch sind – auch bei Scans, die
   schon eine schlechte Textebene mitbringen; die wird dabei ersetzt. Im selben Menü steht,
   wie weit die Erkennung ist. In der Bibliothek: ⋯ an einem Text → „Text neu erkennen …“.
+- **Neue Fassung:** ⋯ → „Neue Fassung …“ liest eine überarbeitete PDF in denselben Text
+  ein; Markierungen, Notizen, Striche und Gelesenes ziehen mit. Wie bei der Lernfassung,
+  siehe [Neue Fassung einlesen](#neue-fassung-einlesen).
 - **Exportieren** (Teilen-Knopf oben): *PDF mit Anmerkungen* – alle Markierungen, Notizen und Striche
   als echte PDF-Anmerkungen für Vorschau, Acrobat, GoodNotes oder Zotero, mit Claudes
   Antworten; *Anmerkungen als Markdown* – Zitate mit Seite, Kommentar, Erklärung und
