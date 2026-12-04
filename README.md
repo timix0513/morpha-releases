@@ -642,6 +642,95 @@ eines Kapitels ein Ergebnis – über mehrere Tage verteilt genügt –, steht b
 Kurs, wie es fürs Sprechen sitzt, und der Block *Sprechen* von heute hakt sich ab. Im Reader
 markiert ein Punkt am Rand, welche Gruppenfrage fehlte, ein Ring, welche wackelte.
 
+## Lernziele
+
+Eine Lernfassung schreibt man zum Lesen – abgefragt wird man in der Prüfung aber anders.
+Mit **Lernzielen** lernst du, was die Prüfung von dir verlangt: Claude liest einmal alles
+Material eines Kurses und legt dir eine **Landkarte** an – was über die Prüfung feststeht,
+welche Themen wie wahrscheinlich drankommen und pro Thema die Dinge, die du können musst,
+je mit zwei bis fünf **Kernpunkten**. Jeder Kernpunkt zeigt auf die Stelle, wo er herkommt
+(Folie und Sekunde in der Vorlesung oder Seite im Text). Gelernt wird dann ohne Claude, mit
+der Tastatur.
+
+Dafür brauchst du *Claude in Morpha* (Einstellungen › Claude). Lernziele gibt es nur in der
+App am Mac, nicht auf dem iPad.
+
+**Was wir wissen.** Auf der Kursseite steht die Zeile *Was wir wissen*: alles, was über die
+Prüfung bekannt ist – Rahmen, wie eine Aufgabe aussieht, wie bewertet wird, was Stoff ist
+und was nicht, Fallen. Jede Aussage hat ein Zeichen: ✓ gesichert (steht auf einer Folie
+oder wurde gesagt), ~ Annahme (abgeleitet, mit Grund), ? offen. Ein Klick auf die Quelle
+springt an die Stelle. Neue Aussagen trägt Claude ein – beim Rechnen der Landkarte oder wenn
+du es in Claude Desktop sagst („In der Prüfung zählt ein Argument zwei Punkte, steht in VL 1
+auf Folie 3“).
+
+**Landkarte rechnen.** Kursseite › Zeile *Lernziele* › **Landkarte rechnen**. Claude geht in
+vier Schritten vor: Prüfungswissen, Themenblöcke mit Stufe (A wahrscheinlich, B möglich,
+C weggelassen, X ausdrücklich nicht Stoff), Lernziele mit Kernpunkten, und zum Schluss prüft
+es alles nach festen Regeln. Das dauert – gemessen **5 bis 15 Minuten** pro Kurs, je nach
+Menge Material – und läuft im Hintergrund weiter, auch wenn du die Ansicht schliesst. Rechnen
+ist teuer: Bei einem grossen Kurs entsprach ein Lauf rund 10 $ an Claude-Kosten; mit einem
+Claude-Abo zählt er gegen deine Limits. Rechne deshalb einmal gründlich, wenn das meiste
+Material da ist. *Anhalten* bricht ab, nichts geht verloren.
+
+**Durchsehen und ändern.** Danach ist die Landkarte ein **Entwurf**. Links stehen die
+Themenblöcke mit ihrer Stufe und darunter die Lernziele, rechts das gewählte mit Kernpunkten,
+Quellen und Aufgaben. Geh sie Block für Block durch:
+- *Titel ändern*, *Kernpunkt dazu*, einen Kernpunkt ändern oder entfernen,
+- **Teilen**, wenn ein Lernziel zwei Gedanken enthält (jeder Kernpunkt kommt in genau einen
+  Teil),
+- **Streichen**, wenn es nicht hingehört,
+- die **Stufe** eines Lernziels ändern,
+- **Stimmt nicht**, wenn etwas falsch ist, das du nicht selbst richtigstellen willst – Claude
+  liest es beim nächsten Rechnen.
+
+Morpha prüft dabei selbst, ob ein Lernziel taugt: ein Satz mit Verb oder Frage, zwei bis fünf
+Kernpunkte, jede Quelle findet ihre Stelle, kein Thema, das ausgeschlossen ist, kein Titel
+doppelt. Was dagegen verstösst, ist markiert und wird nicht abgefragt, bis es behoben ist.
+Wenn alles passt: **Kurs auf Lernziele setzen**. Ab jetzt gilt die Landkarte, und Morpha misst
+deinen Stand an den Lernzielen statt am Abrufen aus der Lernfassung. Was du geändert hast,
+bleibt, auch wenn später neu gerechnet wird.
+
+**Lernen.** *Lernen* auf der Landkarte oder auf der Kursseite neben *Lernziele*, *Block
+lernen* bei einem Themenblock, oder im Wochenplan ein Block *Abfragen* dieses Kurses. Pro
+Lernziel kommt eine Aufgabe, jedes Mal eine andere:
+1. Antworte im Kopf oder tippe (**T**). Hängst du, gibt **H** einen Hinweis – dann zählt es
+   höchstens als „wackelt“.
+2. Sag mit **1** sicher, **2** halb oder **3** geraten, wie sicher du bist. Das zeigt die
+   Kernpunkte.
+3. Hak jeden Kernpunkt ab: genannt, ungenau, fehlt oder falsch (**1**–**9** für den
+   Kernpunkt, **G U F X** für das Ergebnis). Fehlt einer, sag warum: **V** vergessen,
+   **W** verwechselt, **N** nicht verstanden.
+4. **⏎** speichert. Morpha rechnet das Urteil aus deinen Haken: alle Kernpunkte → sitzt,
+   mindestens die Hälfte → wackelt, weniger → Lücke.
+
+Was nicht sass, kommt am Ende des Laufs noch einmal. Hast du getippt, vergleicht Claude deine
+Antwort mit den Kernpunkten und hakt vor – entscheiden tust du. **Esc** beendet jederzeit,
+Bewertetes ist gespeichert. Ein Klick auf eine Quelle öffnet die Stelle; der Lauf wartet.
+
+**Rückblick.** Am Ende des Laufs schaut Claude auf alle Versuche und sagt, was auffällt
+(„dreimal X mit Y verwechselt“), dazu bis zu vier Vorschläge mit je einem Knopf: *Üben* (gleich
+noch eine Runde mit diesen Lernzielen), *Öffnen* (die Stelle nachhören), *Teilen*,
+*Übernehmen* (einen Kernpunkt korrigieren). Nichts ändert sich, bevor du klickst. Darunter
+steht, wann jedes Lernziel wieder dran ist.
+
+**Stand und „wieder dran“.** Ein Lernziel **sitzt**, wenn du an drei verschiedenen Tagen alle
+Kernpunkte hattest – kurz vor der Prüfung reichen zwei. Eine Lücke fängt von vorn an.
+Morpha schlägt vor, wann es wieder drankommt: nach einer Lücke oder „wackelt“ am nächsten Tag,
+sonst nach 3, dann nach 7 Tagen. Unter *Stand* zählt ein Kurs mit Lernzielen Karten und
+Lernziele zusammen; wahrscheinliche Themen (Stufe A) zählen doppelt. Daneben steht, wie oft du
+„sicher“ gesagt hast und ein Kernpunkt fehlte – das ist die Stelle, an der man sich
+überschätzt. Die Kursseite rechnet aus, wie viele Lernziele bis zur Prüfung noch sitzen
+können und wie viel Zeit das braucht; passt es nicht, schlägt sie vor, was du weglassen
+könntest. In die Zeitplanung des Kurses fliesst das noch nicht ein.
+
+**Neues Material.** Kommt nach dem Rechnen eine Vorlesung oder ein Text dazu, zeigt die
+Landkarte **Anpassen**: Claude liest nur das Neue (mit einer neuen Vorlesung gemessen
+3–4 Minuten, ebenfalls gegen deine Limits). Du bekommst einen Vorschlag – neu, geändert,
+fällt weg – und hakst ab, was du nicht willst. Erkennt Morpha bei einem alten Lernziel nicht
+sicher, welches neue dasselbe ist, fragt es dich (*Zuordnen*), dann **Übernehmen**. Dein
+Stand bleibt bei den Lernzielen, die bleiben; was wegfällt und schon geübt war, bleibt
+gestrichen sichtbar. *Alles neu rechnen* kommt genauso als Vorschlag zum Durchsehen.
+
 ## Aufnehmen
 
 Der Prof klickt, du folgst – deshalb ist der Sprung zu einer Foliennummer wichtiger als
