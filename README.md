@@ -709,6 +709,15 @@ Bewertetes ist gespeichert. Ein Klick auf eine Quelle öffnet die Stelle; der La
 **S** überspringt ein Lernziel: Es zählt nicht als Versuch, dein Stand bleibt, und beim
 nächsten Lauf kommt es wieder.
 
+**Zusätze prüfen.** Schreibst du etwas, das zu keinem Kernpunkt gehört, steht es unter
+*Zusatz · nicht in den Kernpunkten* – zuerst ohne Urteil, denn die Kernpunkte sagen dazu
+nichts. **Prüfen** (oder **P**) lässt Claude in der Vorlesung nachsehen: *Stimmt*,
+*Widerspricht der Vorlesung* oder *Nicht in der Vorlesung*, mit einem Satz und der Folie, die
+es belegt (ein Klick öffnet sie). Hält Claude einen Zusatz schon beim Vergleich für
+*fraglich*, prüft Morpha ihn von selbst. Das dauert ein paar Sekunden; abhaken kannst du
+währenddessen. An deinem Urteil ändert ein Zusatz nichts – war er falsch, setz selbst einen
+Kernpunkt auf *falsch*, wenn er dazu gehört.
+
 **Gezielt lernen.** Wenig Zeit, oder du willst nicht wieder bei der ersten Vorlesung
 anfangen? Auf der Landkarte hat *Lernen* rechts einen Pfeil. Er öffnet die Auswahl:
 - **Sitzungen**: Kreuz an, welche drankommen sollen – eine, mehrere oder mit *Alle* den
