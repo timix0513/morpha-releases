@@ -740,6 +740,21 @@ noch eine Runde mit diesen Lernzielen), *Öffnen* (die Stelle nachhören), *Teil
 *Übernehmen* (einen Kernpunkt korrigieren). Nichts ändert sich, bevor du klickst. Darunter
 steht, wann jedes Lernziel wieder dran ist.
 
+**Weiterlernen nach einem Abbruch.** Lauf mit Esc beendet, das Fenster geschlossen oder
+Morpha neu gestartet? Am selben Tag machst du dort weiter, wo du aufgehört hast. Gleich nach
+dem Abbruch steht im Rückblick *Unterbrochen · noch 2 Lernziele, dann 10 noch einmal* mit
+**Weiterlernen** – praktisch, wenn das Esc aus Versehen kam (**⏎** schliesst wie sonst).
+Später findest du den Lauf auf der Kursseite unter *Lernziele* und auf der Landkarte:
+*Philo Kap. 3 angefangen, heute 19:03 · 14 von 16 bewertet, 10 noch einmal* mit
+**Weiterlernen** und **Verwerfen**. Zuerst kommen die Lernziele, die noch nicht dran waren –
+übersprungene auch –, danach noch einmal, was nicht sass. Gezählt wird weiter („Lernziel 15
+von 26“), und der Rückblick am Ende zeigt den ganzen Lauf. *Verwerfen* nimmt nur den Hinweis
+weg, deine Antworten bleiben. Pro Kurs gibt es einen angefangenen Lauf: Beantwortest du in
+einem neuen Lauf etwas, tritt er an seine Stelle. Um Mitternacht ist der Hinweis weg – am
+nächsten Tag bringt ohnehin jeder Lauf, was fällig ist. Willst du in Claude Desktop einen
+neuen Lauf, erinnert dich Claude zuerst ans Weiterlernen: Ein neuer liesse alles weg, was
+heute schon dran war.
+
 **Stand und „wieder dran“.** Ein Lernziel **sitzt**, wenn du an drei verschiedenen Tagen alle
 Kernpunkte hattest – kurz vor der Prüfung reichen zwei. Eine Lücke fängt von vorn an.
 Morpha schlägt vor, wann es wieder drankommt: nach einer Lücke oder „wackelt“ am nächsten Tag,
