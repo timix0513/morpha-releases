@@ -706,6 +706,33 @@ Lernziel kommt eine Aufgabe, jedes Mal eine andere:
 Was nicht sass, kommt am Ende des Laufs noch einmal. Hast du getippt, vergleicht Claude deine
 Antwort mit den Kernpunkten und hakt vor – entscheiden tust du. **Esc** beendet jederzeit,
 Bewertetes ist gespeichert. Ein Klick auf eine Quelle öffnet die Stelle; der Lauf wartet.
+**S** überspringt ein Lernziel: Es zählt nicht als Versuch, dein Stand bleibt, und beim
+nächsten Lauf kommt es wieder.
+
+**Gezielt lernen.** Wenig Zeit, oder du willst nicht wieder bei der ersten Vorlesung
+anfangen? Auf der Landkarte hat *Lernen* rechts einen Pfeil. Er öffnet die Auswahl:
+- **Sitzungen**: Kreuz an, welche drankommen sollen – eine, mehrere oder mit *Alle* den
+  ganzen Kurs. Rechts steht, wie viele Lernziele eine Sitzung hat und was heute fällig ist.
+- **Stufe**: *A und B* oder *Nur A* (die wahrscheinlichen Themen). Hast du ein Lernziel
+  selbst auf A gesetzt, kommt es mit.
+- **Zeit**: *Ohne Grenze* oder 15, 30, 45, 60 Minuten. Mit einer Grenze kommen so viele
+  Lernziele, wie hineinpassen, das Wichtigste zuerst: Stufe A vor B, darin Fälliges vor
+  Neuem; was erst später wieder dran wäre, kommt zuletzt.
+- **Reihenfolge**: *Wie Landkarte* oder *Neueste zuerst* (die letzte Sitzung zuerst).
+
+Unten steht vor dem Start, wie viele Lernziele kommen, wie lange das etwa dauert und wie
+viele draussen bleiben. **⏎** oder *Lernen* startet. Morpha merkt sich die Wahl pro Kurs: Der
+Knopf *Lernen* selbst startet beim nächsten Mal gleich wieder damit. Was heute schon dran
+war, bleibt wie immer draussen.
+
+**Claude stellt einen Lauf zusammen.** Mit [Claude Desktop](#mit-ki-und-anki-lernen) kannst
+du es auch sagen: „Stell mir für Economic History einen Lauf mit dem zusammen, was am
+schlechtesten sitzt, höchstens 20 Minuten.“ Claude zeigt dir zuerst, was käme – es kann
+Sitzungen, Stufe und Zeit wählen oder einzelne Lernziele in einer eigenen Reihenfolge, auch
+welche Aufgabe du zu einem Lernziel bekommst. Nach deinem Okay erscheint in Morpha auf der
+Kursseite und der Landkarte *Claude schlägt einen Lauf vor* mit **Starten** und
+**Verwerfen**. Der Lauf öffnet sich nie von selbst, und gelernt und bewertet wird wie sonst
+in Morpha. Der Vorschlag bleibt, bis du ihn startest, verwirfst oder Morpha beendest.
 
 **Rückblick.** Am Ende des Laufs schaut Claude auf alle Versuche und sagt, was auffällt
 („dreimal X mit Y verwechselt“), dazu bis zu vier Vorschläge mit je einem Knopf: *Üben* (gleich
@@ -1453,6 +1480,7 @@ beim Lesen „Was heisst das hier?“.
 | „Erweiterung installiert, noch nicht verbunden“ in der App | Claude Desktop öffnen, eine Frage stellen. Bleibt es dabei: Claude Desktop ganz beenden und neu öffnen. |
 | „Morpha wurde aktualisiert … Claude ganz beenden und neu öffnen“ | Kommt nur mit dem Eintrag in der Konfiguration oder in Claude Code vor: Claude ganz beenden und neu öffnen. In Claude Desktop danach besser einmal „Verbinden“ – mit der Erweiterung kommt die Meldung nach Updates nicht mehr. |
 | Hinweis auf die Erweiterung „Vorlesung-Sync“ | Siehe [Von Vorlesung-Sync zu Morpha](#von-vorlesung-sync-zu-morpha): neu verbinden, dann die alte in Claude Desktop entfernen. |
+| Claude kennt ein neues Werkzeug nicht (etwa nach einem Update von Morpha) | Claude Desktop ganz beenden und neu öffnen. Zeigt Morpha unter Einstellungen → Claude „Die Erweiterung in Claude Desktop ist älter als diese App“: **Erweiterung aktualisieren** – danach bekommt Claude neue Werkzeuge mit, sobald Morpha aktualisiert ist. |
 | „Fehler 404“ | Die App ist zu alt: Morpha → „Nach Updates suchen …“. |
 | „… ist kein gültiges JSON“ | Die App fasst eine kaputte `claude_desktop_config.json` nicht an (die Erweiterung geht trotzdem). Die Datei in Claude → Einstellungen → Entwickler → „Konfiguration bearbeiten“ reparieren. |
 | Server fehlt in Claude Desktop (Eintrag von Hand) | Meist ein Komma zu viel oder zu wenig in der JSON-Datei. Danach Claude ganz beenden. Logs: Mac `~/Library/Logs/Claude/`, Windows `%APPDATA%\Claude\logs\`. |
