@@ -680,8 +680,9 @@ Quellen und Aufgaben. Geh sie Block für Block durch:
   Teil),
 - **Streichen**, wenn es nicht hingehört,
 - die **Stufe** eines Lernziels ändern,
-- **Stimmt nicht**, wenn etwas falsch ist, das du nicht selbst richtigstellen willst – Claude
-  liest es beim nächsten Rechnen.
+- **Melden**, wenn an einer Aufgabe oder am Lernziel etwas nicht stimmt – bei der Aufgabe
+  oder unten fürs ganze Lernziel. Claude sieht es sich später an (siehe *Melden, wenn etwas
+  nicht stimmt*).
 
 Morpha prüft dabei selbst, ob ein Lernziel taugt: ein Satz mit Verb oder Frage, zwei bis fünf
 Kernpunkte, jede Quelle findet ihre Stelle, kein Thema, das ausgeschlossen ist, kein Titel
@@ -708,6 +709,37 @@ Antwort mit den Kernpunkten und hakt vor – entscheiden tust du. **Esc** beende
 Bewertetes ist gespeichert. Ein Klick auf eine Quelle öffnet die Stelle; der Lauf wartet.
 **S** überspringt ein Lernziel: Es zählt nicht als Versuch, dein Stand bleibt, und beim
 nächsten Lauf kommt es wieder.
+
+**Melden, wenn etwas nicht stimmt.** Fragt eine Aufgabe nach einer Grafik, die nicht
+dasteht, ist sie unklar oder passt ein Kernpunkt nicht? Drück **M** (oder *Melden*), in der
+Aufgabe oder beim Bewerten. Unter der Aufgabe öffnet sich *Was stimmt nicht?*: Die
+Vorschläge darüber (*Grafik fehlt*, *Aufgabe unklar*, *Kernpunkt stimmt nicht*) fangen den
+Satz an, mehr schreiben musst du nicht. **⏎** meldet, **Esc** bricht ab. Was du bis dahin
+getippt hast, geht mit – so sieht Claude, wo du hängen geblieben bist. In der Aufgabe kommt
+dasselbe Lernziel gleich mit einer anderen Aufgabe. Die gemeldete **ruht**: Bis Claude sie
+angesehen hat, bekommst du zu diesem Lernziel immer eine andere. Hat es keine andere, bleibt
+sie stehen – antworte trotzdem oder überspring sie mit **S**. Aus Versehen gemeldet? In der
+Aufgabe nimmt **⌫** es zurück, solange *Gemeldet* dasteht. Meldest du beim Bewerten, zählt
+dein Versuch wie sonst. An deinem Stand ändert Melden nichts.
+
+**Claude sieht es sich an.** Sag in [Claude Desktop](#mit-ki-und-anki-lernen) *„Schau dir
+meine Meldungen an“* (oder unter „+“ › Morpha *Meldungen ansehen*). Claude prüft jede
+Meldung an der Vorlesung und sagt dir, was es gefunden hat und was es ändern würde: die
+Aufgabe umschreiben oder ersetzen, die Folie mit der Grafik an die Aufgabe hängen, eine
+Falle oder eigene Hinweise für **H** setzen – oder nichts, wenn die Aufgabe stimmt. Geändert
+wird erst nach deinem Okay; dann beantwortet Claude die Meldung, und die Aufgabe kommt wieder
+dran. Hat eine Aufgabe eine Folie, steht das Bild im Lauf über der Aufgabe; ein Klick öffnet
+die Vorlesung an der Stelle, der Lauf wartet. Aufgaben, die eine Grafik nennen und noch keine
+Folie haben, findet Claude auch, ohne dass du jede meldest.
+
+**Antworten auf der Landkarte.** Oben steht zum Beispiel *3 gemeldet*: Ein Klick springt zum
+ersten Lernziel mit offener Meldung, jeder weitere zum nächsten; in der Liste haben sie einen
+Punkt. Beim Lernziel stehen unter *Meldungen* deine Meldungen und, sobald Claude geantwortet
+hat, seine Antwort und darunter jede Änderung (*Aufgabe 2: Folie 12 angehängt*). Passt dir
+eine nicht, nimmt **Zurücknehmen** sie zurück. Hat sich eine offene Meldung erledigt,
+nimmt **Aufheben** sie weg, und die Aufgabe ruht nicht mehr. Melden geht auch hier: *Melden*
+bei einer Aufgabe oder unten fürs ganze Lernziel. Aufgaben selbst ändern kannst du in Morpha
+nicht – das macht Claude.
 
 **Zusätze prüfen.** Schreibst du etwas, das zu keinem Kernpunkt gehört, steht es unter
 *Zusatz · nicht in den Kernpunkten* – zuerst ohne Urteil, denn die Kernpunkte sagen dazu
@@ -1481,6 +1513,7 @@ Morpha, in Claude Code als Befehl:
 | Syllabus | `/mcp__morpha__syllabus` | Syllabus lesen, Lese-Aufgaben mit Fristen vorschlagen, nach Bestätigung anlegen |
 | Kurs aufräumen | `/mcp__morpha__aufraeumen` | listet, was in einem Kurs nicht stimmt – fehlende Folien, nicht transkribierte Aufnahmen, Vorlesungen ohne Sitzung, doppelte oder leere, Scans ohne Text oder quer – und was Claude dagegen tun würde; geändert wird erst nach deinem Okay |
 | Anki lernen | `/mcp__morpha__anki_lernen` | fällige Karten eines Kurses oder eines Unterdecks im Chat abfragen, Unverstandenes aus der Vorlesung erklären; bewertet wird danach in Anki. Fürs Unterdeck kopiert ihn „Mit Claude abfragen“ in Morpha |
+| Meldungen ansehen | `/mcp__morpha__meldungen` | was du im Lernlauf oder auf der Landkarte gemeldet hast: Claude prüft jede Meldung an der Vorlesung, sagt, was es ändern würde, und ändert erst nach deinem Okay; die Antwort steht auf der Landkarte (siehe [Lernziele](#lernziele)) |
 
 **Kursprofil:** *„Leg mit mir das Kursprofil für Mikro an“* – Claude fragt nach Prüfungsform,
 Format, wie sich der Kurs lernt, wie viel Zeit er pro Woche bekommt, den Phasen bis zur
