@@ -422,8 +422,10 @@ hinzufügen …* – während der Sitzung auch im Klang-Menü der Leiste (Lautsp
 OGG, Opus; bis 1 GB pro Datei, auch lange Mixe). Die Titel stehen danach im Menü. Ein Klick setzt das
 Häkchen oder nimmt es weg, *Alle* wählt alle. Gespielt werden die angehakten der Reihe nach;
 mit *Wiederholen* geht es danach von vorn (ein einzelner Titel läuft als Schleife), ohne ist
-nach dem letzten Titel Ruhe. In der Pause blendet die Musik aus und spielt im nächsten Fokus
-an derselben Stelle weiter. Morpha gleicht die Lautstärke der Titel an. WAV, AIFF und FLAC
+nach dem letzten Titel Ruhe. Eine neue Sitzung beginnt beim ersten Titel von vorn – mit
+*Zufällig starten* an einer zufälligen Stelle, damit du bei einem Mix von Stunden nicht immer
+den Anfang hörst (Titel ab 10 Minuten mittendrin, kürzere von ihrem Anfang). In der Pause
+blendet die Musik aus und spielt im nächsten Fokus an derselben Stelle weiter. Morpha gleicht die Lautstärke der Titel an. WAV, AIFF und FLAC
 werden beim Hinzufügen verkleinert. Die Dateien bleiben auf deinem Rechner und kommen nicht
 mit, wenn du Vorlesungen teilst.
 
