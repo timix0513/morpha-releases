@@ -743,6 +743,17 @@ Kursseite und der Landkarte *Claude schlägt einen Lauf vor* mit **Starten** und
 **Verwerfen**. Der Lauf öffnet sich nie von selbst, und gelernt und bewertet wird wie sonst
 in Morpha. Der Vorschlag bleibt, bis du ihn startest, verwirfst oder Morpha beendest.
 
+**Kurz vor der Prüfung: frei.** Normalerweise hält sich auch Claudes Lauf an die Zeiten von
+Morpha: Was heute schon dran war, bleibt draussen, und was erst in ein paar Tagen wieder
+dran wäre, kommt zuletzt. Kurz vor der Prüfung oder wenn du es sagst („nimm auch, was ich
+heute schon hatte“), kann Claude das aufheben – nur nach deinem Okay. Dann kommt jedes
+Lernziel, das Claude wählt, in der gewählten Reihenfolge; mit einer Zeitgrenze zuerst die
+wahrscheinlichen Themen (Stufe A). Der Hinweis in Morpha sagt dir vor dem Start, wie viele
+davon heute schon dran waren: *12 Lernziele, 8 davon heute schon dran*. Diese kommen im Lauf
+als *noch einmal*. Bewertet wird wie immer: Ein zweites „sicher“ am selben Tag bringt dich
+nicht schneller zu *sitzt*, eine Lücke zählt aber – und „wieder dran“ rechnet ab diesem
+Versuch.
+
 **Rückblick.** Am Ende des Laufs schaut Claude auf alle Versuche und sagt, was auffällt
 („dreimal X mit Y verwechselt“), dazu bis zu vier Vorschläge mit je einem Knopf: *Üben* (gleich
 noch eine Runde mit diesen Lernzielen), *Öffnen* (die Stelle nachhören), *Teilen*,
@@ -762,7 +773,7 @@ weg, deine Antworten bleiben. Pro Kurs gibt es einen angefangenen Lauf: Beantwor
 einem neuen Lauf etwas, tritt er an seine Stelle. Um Mitternacht ist der Hinweis weg – am
 nächsten Tag bringt ohnehin jeder Lauf, was fällig ist. Willst du in Claude Desktop einen
 neuen Lauf, erinnert dich Claude zuerst ans Weiterlernen: Ein neuer liesse alles weg, was
-heute schon dran war.
+heute schon dran war (ausser Claude stellt ihn *frei* zusammen, siehe oben).
 
 **Stand und „wieder dran“.** Ein Lernziel **sitzt**, wenn du an drei verschiedenen Tagen alle
 Kernpunkte hattest – kurz vor der Prüfung reichen zwei. Eine Lücke fängt von vorn an.
