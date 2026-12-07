@@ -589,6 +589,16 @@ Verbindung. Das Datum der Sitzung darf im Kapiteltitel vorn oder hinten stehen �
 *(23.09., Online-Lecture I)* genauso wie *(23.09.)* –, dann weiss Morpha, zu welcher Sitzung
 ein Kapitel gehört.
 
+**Feste Prüfungsfragen.** Gibt die Dozentin eine Liste fester Fragen heraus, aus denen in
+der Prüfung eine gestellt wird, kommen sie in einen eigenen Teil vor den Kapiteln, dessen
+Titel das Wort *Prüfungsfragen* enthält (etwa *Die zwölf Prüfungsfragen*). Pro Frage eine
+Überschrift *P 3 · Titel (Kap. 4)* in der Grösse der anderen Zwischentitel, darunter die
+Frage als Zitat und die Tabelle *Baustein | Inhalt*; ein Absatz oder eine weitere Tabelle
+dazwischen zählt zur Lösung. *(Kap. 4)* sagt, zu welchem Kapitel die Frage gehört. Im
+Reiter *Mündlich* steht dann zuoberst *Die 12 Prüfungsfragen*, **Noch eine Frage ziehen**
+bleibt bei ihnen, und die Probeprüfung zieht nur aus ihnen – die Gruppenfragen üben weiter
+die Kapitel. Auf der Kursseite heisst die Zeile dann *Mündlich*.
+
 **Wo es losgeht.** Wie sonst beim Abrufen, dazu:
 - Im Wochenplan an Blöcken *Sprechen*: *Abrufen* öffnet gleich *Mündlich*, beim Kapitel der
   Sitzung des Blocks. *Mit Claude* bleibt daneben, wenn du lieber mit Claude sprichst.
