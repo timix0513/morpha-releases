@@ -696,7 +696,7 @@ lernen* bei einem Themenblock, oder im Wochenplan ein Block *Abfragen* dieses Ku
 Lernziel kommt eine Aufgabe, jedes Mal eine andere:
 1. Antworte im Kopf oder tippe (**T**). Hängst du, gibt **H** einen Hinweis – dann zählt es
    höchstens als „wackelt“.
-2. Sag mit **1** sicher, **2** halb oder **3** geraten, wie sicher du bist. Das zeigt die
+2. Sag mit **1** geraten, **2** halb oder **3** sicher, wie sicher du bist. Das zeigt die
    Kernpunkte.
 3. Hak jeden Kernpunkt ab: genannt, ungenau, fehlt oder falsch (**1**–**9** für den
    Kernpunkt, **G U F X** für das Ergebnis). Fehlt einer, sag warum: **V** vergessen,
